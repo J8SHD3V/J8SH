@@ -1,1 +1,4 @@
-# J8SH
+ - Hi, I’m Josh 
+ - I Do FiveM Development
+ - I know, HTML, JS, Lua, CSS. And Im Learning React. Mantime CSS,
+ -  Contact me via discord J8SH.5M
